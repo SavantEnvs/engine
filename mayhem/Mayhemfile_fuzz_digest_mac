@@ -1,0 +1,9 @@
+project: savantenvs/engine
+target: fuzz_digest_mac
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_digest_mac/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_digest_mac
+    libfuzzer: true
+    timeout: 10

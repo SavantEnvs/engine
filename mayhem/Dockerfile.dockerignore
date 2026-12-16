@@ -1,0 +1,9 @@
+# Docker reads this file (next to mayhem/Dockerfile) INSTEAD of upstream's root .dockerignore, which
+# drops .git/ and other files the commit image must carry (SPEC §6.2 item 2: full repo incl. .git).
+build/
+*.o
+*.a
+*.so
+.DS_Store
+*.swp
+*~

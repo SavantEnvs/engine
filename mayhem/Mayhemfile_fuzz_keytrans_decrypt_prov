@@ -1,0 +1,9 @@
+project: savantenvs/engine
+target: fuzz_keytrans_decrypt_prov
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_keytrans_decrypt_prov/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_keytrans_decrypt_prov
+    libfuzzer: true
+    timeout: 10
